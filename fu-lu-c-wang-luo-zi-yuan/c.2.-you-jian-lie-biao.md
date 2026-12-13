@@ -2,58 +2,58 @@
 
 邮件列表是向聚焦 FreeBSD 的受众提问或展开技术讨论的最直接途径。FreeBSD 有许多不同主题的邮件列表。将问题发到最合适的列表，总能得到更快、更准确的回复。
 
-技术列表的讨论应围绕技术话题展开。
+技术列表的讨论应保持技术性。
 
-所有 FreeBSD 的用户和开发者都应该订阅 [FreeBSD 公告邮件列表](https://lists.freebsd.org/subscription/freebsd-announce)。
+FreeBSD 的所有用户和开发者都应订阅 [FreeBSD 公告邮件列表](https://lists.freebsd.org/subscription/freebsd-announce)。
 
 > **注意**
 >
-> 如需测试 FreeBSD 邮件列表功能，请发往 [FreeBSD 测试邮件列表](https://lists.freebsd.org/subscription/freebsd-test)，不要向其他列表发送测试消息。
+> 要测试 FreeBSD 邮件列表的功能，请使用 [FreeBSD 测试邮件列表](https://lists.freebsd.org/subscription/freebsd-test)。请不要向任何其他列表发送测试消息。
 
-不确定该向哪个列表提问时，可参考[《如何从 FreeBSD-questions 邮件列表获得最佳结果》](https://docs.freebsd.org/en/articles/freebsd-questions/)。
+如果不确定该把问题发到哪个列表，请参见[如何从 FreeBSD-questions 邮件列表获得最佳结果](https://docs.freebsd.org/en/articles/freebsd-questions/)。
 
 向任何列表发帖之前，请：
 
-* 阅读[邮件列表常见问题（FAQ）文档](https://docs.freebsd.org/en/articles/mailing-list-faq/)，了解如何善用邮件列表，例如怎样避免反复出现相同的讨论。
-* 搜索历史存档，确认是否已经有人发过相同问题。
+* 阅读[邮件列表常见问题](https://docs.freebsd.org/en/articles/mailing-list-faq/)（FAQ）文档，了解如何最好地使用邮件列表，例如如何避免反复出现的讨论。
+* 搜索存档，看看是否已有人发过同样内容。
 
-存档搜索方式包括：
+存档搜索界面包括：
 
-* <https://lists.freebsd.org/search/>（FreeBSD，实验性）
-* <https://www.freebsd.org/search/>（DuckDuckGo）
+- <https://lists.freebsd.org/search/>（FreeBSD，实验性）
+- <https://www.freebsd.org/search/>（DuckDuckGo）
 
-请注意，发往 FreeBSD 邮件列表的消息会永久存档。如有保护隐私的需要，建议使用一次性辅助邮箱地址，只发送公开信息。
+请注意，这也意味着发往 FreeBSD 邮件列表的消息会被永久存档。涉及隐私保护时，可考虑使用一次性的次级邮箱地址，并只发布公开信息。
 
 FreeBSD 提供的存档：
 
-* 不将链接渲染为可点击的链接
-* 不显示内嵌图片
-* 不渲染 HTML 邮件中的 HTML 内容
+* 不把链接显示为链接
+* 不显示内联图片
+* 不显示 HTML 邮件的 HTML 内容。
 
-FreeBSD 公共邮件列表可[在此](https://lists.freebsd.org/)查阅。
+FreeBSD 公共邮件列表可[在此](https://lists.FreeBSD.org)查阅。
 
-## C.2.1. 如何订阅或取消订阅
+## 1. 如何订阅或退订
 
-访问 <https://lists.freebsd.org/>，点击列表名称可展开其选项。
+在 <https://lists.FreeBSD.org> 上，单击列表名称即可展开其选项。
 
-订阅后，向 `listname@FreeBSD.org` 发送邮件即可发帖。邮件将分发给所有列表成员。
+订阅后，向 `listname@FreeBSD.org` 发送邮件即可发帖，消息会分发给列表成员。
 
-## C.2.2. 邮件列表基本规则
+## 2. 列表基本规则
 
-所有 FreeBSD 邮件列表均有基本规则，使用者必须遵守。违规者将收到 FreeBSD 邮件管理员 [postmaster@FreeBSD.org](mailto:postmaster@FreeBSD.org) 的两次书面警告，第三次违规时，该用户将被移出所有 FreeBSD 邮件列表，并禁止再次发帖。我们很遗憾不得不制定这些规则和措施，但如今互联网环境确实严酷，许多人未曾意识到某些机制有多么脆弱。
+*所有* FreeBSD 邮件列表都有一些基本规则，使用者必须遵守。违反这些准则会收到 FreeBSD 邮件管理员（[postmaster@FreeBSD.org](mailto:postmaster@FreeBSD.org)）两次书面警告，第三次违规将被从所有 FreeBSD 邮件列表中移除，并被过滤而无法再发帖。我们也很遗憾必须有这样的规则和措施，但如今的互联网环境似乎相当严苛，许多人并未意识到它的某些机制有多么脆弱。
 
-基本守则：
+规则如下：
 
-* 任何帖子的主题应符合所在列表的基本定位。如果列表以技术问题为主，帖子就应围绕技术讨论展开。持续发表无关言论或辱骂只会降低邮件列表对所有人的价值，不会被容忍。若无特定主题、希望自由讨论，可使用 [FreeBSD 聊天邮件列表](https://lists.freebsd.org/subscription/freebsd-chat)。
-* 不应同时向超过 2 个邮件列表发帖，且仅在确实有必要双发时才可如此。大多数列表的订阅者高度重叠，除了极罕见的组合（如“-stable 与 -scsi”），没有理由向多个列表发帖。如果收到的邮件在抄送行列出多个邮件列表，回复前请先修剪抄送行。*无论最初的发帖者是谁，回复者仍需对跨列表发帖负责。*
-* 禁止人身攻击和辱骂（包括争论时），用户和开发者无一例外。严重违反网络礼仪的行为（如未经许可摘录或转发私人邮件），虽然不会特别强制执行，但会受到谴责。
-* 严禁推广与 FreeBSD 无关的产品或服务，如果确认为垃圾广告发帖，将立即封禁。
+* 任何帖子的主题都应符合所发列表的基本定位。如果列表讨论技术问题，帖子就应包含技术讨论。持续无关的闲聊或谩骂只会贬损邮件列表对所有人的价值，不会被容忍。若要自由讨论、不限定具体主题，可以改用 [FreeBSD 闲聊邮件列表](https://lists.freebsd.org/subscription/freebsd-chat)。
+* 任何帖子都不应发到超过 2 个邮件列表，且只有确实存在明确而明显的需求时才同时发到 2 个。大多数列表的订阅者重叠很多，除最冷门的组合（如“-stable 与 -scsi”）外，实在没有理由一次发到多个列表。收到 `Cc` 行含多个邮件列表的消息时，回复前请删减 `Cc` 行。*无论原发帖人是谁，回复者仍须对交叉发帖负责。*
+* 不允许人身攻击和（争论中的）粗俗言语，对用户和开发者一视同仁。截取或转发私人邮件而未获（也不会获得）许可这类严重违反网络礼仪的行为，虽不专门强制处罚，但会受到谴责。
+* 严禁宣传与 FreeBSD 无关的产品或服务，若查明违规者是在发垃圾邮件做广告，将立即封禁。
 
-## C.2.3. 在邮件列表上的过滤
+## 3. 邮件列表的过滤
 
-FreeBSD 邮件列表经过多重过滤，以阻止垃圾邮件、病毒及其他不受欢迎邮件的分发。本节描述的过滤措施并非全部，仅涉及部分保护手段。
+FreeBSD 邮件列表会经过多种方式过滤，以防垃圾邮件、病毒和其他不受欢迎的邮件传播。本节描述的措施并不涵盖所有用于保护邮件列表的过滤手段。
 
-邮件列表只接受部分类型的附件。MIME 类型不在以下列表中的附件，会在邮件分发到邮件列表之前被剥离。
+邮件列表只允许某些类型的附件。MIME 内容类型不在下列名单中的附件，将在邮件分发到邮件列表之前被剥离。
 
 * application/octet-stream
 * application/pdf
@@ -68,13 +68,15 @@ FreeBSD 邮件列表经过多重过滤，以阻止垃圾邮件、病毒及其他
 * text/x-diff
 * text/x-patch
 
-部分邮件列表可能接受其他 MIME 类型的附件，但以上列表适用于大多数邮件列表。
+> **注意**
+>
+> 有些邮件列表可能允许其他 MIME 内容类型的附件，但上述列表应适用于大多数邮件列表。
 
-若一封多部分邮件同时包含 text/plain 和 text/html：
+如果多部分消息同时包含 text/plain 和 text/html 部分：
 
-* 收件人将收到两部分
-* lists.freebsd.org 会展示 text/plain 部分，并提供查看原始文本（源码，其中包含原始 HTML 内容）的选项。
+- 收件人会收到两部分
+- lists.freebsd.org 会呈现 text/plain，并提供查看原始文本的选项（原文，各部分中含原始 HTML）。
 
-若 text/plain 未与 text/html 同时出现：
+如果 text/html 没有附带 text/plain：
 
-* 会将 HTML 转换为纯文本。
+- 会从 HTML 转换为纯文本。
