@@ -4,4 +4,4 @@ FreeBSD 新手会发现本书的第一部分引导你完成 FreeBSD 安装过程
 
 走到这里之后，手册的第二部分篇幅更大，是面向 FreeBSD 系统管理员的各种主题的全面参考。其中一些章节可能建议先读某些内容，这会在每章开头的概述中注明。
 
-更多信息来源列表请参见[参考书目](../fu-lu-b-shu-mu/b.1-freebsd-xiang-guan-shu-ji.md)。
+更多信息来源列表请参见[参考书目](../fu-lu-b-shu-mu/b.1.-freebsd-xiang-guan-shu-ji.md)。

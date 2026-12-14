@@ -17,7 +17,7 @@
 [X Window 系统](../di-5-zhang-x-window-xi-tong/5.1.-gai-shu.md)::
 总体介绍 X Window 系统，尤其是如何在 FreeBSD 上使用 X11，并介绍 KDE、GNOME 等常见桌面环境。
 
-[Wayland](../di-6-zhang-freebsd-zhong-wayland/6.1.-gai-shu.md)::
+[Wayland](../di-6-zhang-freebsd-zhong-wayland/6.1.-gai.shu.md)::
 总体介绍 Wayland 显示服务器，尤其是在 FreeBSD 上使用 Wayland，并介绍 Wayfire、Hikari、Sway 等常见混成器。
 
 [桌面环境](../di-8-zhang-zhuo-mian-huan-jing/8.1.-gai-shu.md)::
@@ -62,7 +62,7 @@
 [GEOM：模块化磁盘转换框架](../di-22-zhang-geom-mo-kuai-hua-ci-pan-zhuan-huan-kuang-jia/22.1.-gai-shu.md)::
 介绍 FreeBSD 中的 GEOM 框架是什么，以及如何配置各种受支持的 RAID 级别。
 
-[Z 文件系统（ZFS）](../di-23-zhang-z-wen-jian-xi-tong-zfs/23.1.-gai-shu.md)::
+[Z 文件系统（ZFS）](../di-23-zhang-z-wen-jian-xi-tong-zfs/23.1.-shi.shen.me.shi.zfs.yu.zhong.bu.tong.md)::
 介绍 OpenZFS 存储平台，并提供快速入门指南和在 FreeBSD 下运行 OpenZFS 的高级主题信息。
 
 [其他文件系统](../di-24-zhang-qi-ta-wen-jian-xi-tong/24.1.-gai-shu.md)::
@@ -101,7 +101,7 @@
 [获取 FreeBSD](../fu-lu-a-huo-qu-freebsd/a.1.-jing-xiang-zhan.md)::
 列出获取 CDROM 或 DVD 版 FreeBSD 介质的不同来源，以及互联网上可下载和安装 FreeBSD 的各个站点。
 
-[参考书目](../fu-lu-b-shu-mu/b.1-freebsd-xiang-guan-shu-ji.md)::
+[参考书目](../fu-lu-b-shu-mu/b.1.-freebsd-xiang-guan-shu-ji.md)::
 本书涉及许多不同主题，读者可能希望得到更详细的解释。参考书目列出了正文中引用过的许多优秀书籍。
 
 [网络资源](../fu-lu-c-wang-luo-zi-yuan/c.1.-wang-zhan.md)::
