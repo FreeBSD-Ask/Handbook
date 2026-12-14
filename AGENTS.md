@@ -12,7 +12,7 @@ This file provides guidance to AI coding agents when working with code in this r
 
 流程：拉取 git 项目（注意，因为部分文件存在英文冒号，在 Windows 下无法拉取，需要下载 zip 压缩包）：<https://github.com/freebsd/freebsd-doc>
 
-当前翻译 git 版本：e050e65347c6967f74ed9ff20f19e3eef91c0857
+当前翻译 git 版本：04d4762a1c2d023e41c42e4be0807c764d5cbee1
 
 路径：**documentation/content/en/books/handbook**
 
