@@ -1,5 +1,7 @@
 # 编辑日志
 
+- 2026.12.15 以 freebsd-doc main（04d4762a）为基准完成全书逐句深度校对：第 1-35 章、前言与附录 A-D、术语表逐句对照原文，修正事实性错误、漏译（如 ZFS 发送流选项 `-w` 对未加密数据集的等价说明）、版本过时、机翻腔与用词不当；统一术语（release→发行版、Ports Collection→Ports、provider 保留英文、base system→基本系统）；统一正文路径与 IP 为加粗格式；清理 AsciiDoc 残留（`::` 定义列表、行尾 `+` 续行、`man:` 宏、表格内 HTML）；规范附录 C 与前言的小节编号；修复全书内部链接与锚点（含 17.12 文件名、23.4/23.6 节号错位等）；新增本地校验工具（结构、H1 同步、技术要素、路径格式、内部链接五项检查），全部 0 问题；markdownlint 0 issues
+
 - 2026.12.14 以 freebsd-doc main（<https://github.com/freebsd/freebsd-doc/commit/04d4762a1c2d023e41c42e4be0807c764d5cbee1>）为英文基准逐章重译全书：第 1-35 章、前言及附录 A-C 按原文重写（H2 节对应独立文件，H3/H4 保留在文件内）；术语表、附录 D 与各部分介绍页经核对与基准一致，保持原样；同时按当前标题同步目录与节文件 slug（11 个目录、50 个文件改名，SUMMARY 与全书内部链接一并更新）；全文 markdownlint 0 issues
 
 - 2026.12.11 全书按 en 基准（freebsd-doc @ e050e65）完成一轮系统修订与回归：结构对账（35 章 + 4 附录 + 前言，H1-H4 与 SUMMARY 一致）；修正事实性错误、漏译、机翻腔、版本过时与文字错误；统一术语（repository→存储库、base system→基本系统、bug 保留、第二人称“你”、集合 Ports/单个 Port 大写、jail 正文小写）；H1/SUMMARY 统一 6 条标题（13.5、15.3、18.3、22.6、22.7、33.5）并手动同步 mu-lu.md；附录 B `b.4` slug 由“开发指南”改为“期刊、学报与杂志”并同步 SUMMARY 与链接；修复 MD034 裸 URL；全量 markdownlint 0 issues、692 条内部链接无缺失

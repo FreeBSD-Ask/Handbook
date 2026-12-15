@@ -4,11 +4,9 @@ FreeBSD 发展迅猛，印刷媒体难以有效传递最新信息。跟踪发展
 
 FreeBSD 用户社区提供了大量技术支持，论坛、聊天和邮件是其中最流行、最有效的沟通方式。
 
-下面概述最重要的联络渠道。[社区 wiki 页面](https://wiki.freebsd.org/Community)可能更新。
+下面概述最重要的联络渠道。[社区 wiki 页面](https://wiki.freebsd.org/Community)可能更为及时。
 
 如果发现任何冗余或尚未列出的资源，请告知 [FreeBSD 文档项目邮件列表](https://lists.freebsd.org/subscription/freebsd-doc)。
-
-## 1. 网站
 
 * [FreeBSD 论坛](https://forums.FreeBSD.org/)提供基于 Web 的讨论区，用于 FreeBSD 问答和技术讨论。
 * [FreeBSD Wiki](https://wiki.FreeBSD.org/)提供各种尚未收入手册的信息。

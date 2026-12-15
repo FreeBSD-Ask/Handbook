@@ -12,4 +12,4 @@
 * *The Design And Implementation Of The Freebsd Operating System*，第二版，由 [Pearson Education, Inc.](https://www.pearson.com/store/p/design-and-implementation-of-the-freebsd-operating-system-the/P200000000463/9780321968975) 出版，2014。ISBN：978-0321968975
 * *UNIX and Linux System Administration Handbook*，第五版，由 [Pearson Education, Inc.](https://www.pearson.com/en-us/subject-catalog/p/unix-and-linux-system-administration-handbook/P200000000513/9780137460359) 出版，2017。ISBN：978-0134277554
 * *Designing BSD Rootkits*，由 [No Starch Press](https://nostarch.com/rootkits.htm) 出版，2007。ISBN：978-1593271428
-* *FreeBSD Jails using VNETs*，由 [gumroad](https://rderik.gumroad.com/l/uwOLZ) 出版
+* *FreeBSD Jails using VNETs*，在 [gumroad](https://rderik.gumroad.com/l/uwOLZ) 上发布

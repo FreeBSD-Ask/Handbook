@@ -2,7 +2,7 @@
 
 这里列出了 `FreeBSD.org` 官方成员的 OpenPGP 密钥。这些密钥可用来验证签名，或向某位官方成员发送加密邮件。FreeBSD OpenPGP 密钥的完整列表见 [PGP Keys](https://docs.freebsd.org/en/articles/pgpkeys/) 文章。完整的密钥环可在 [pgpkeys.txt](https://docs.freebsd.org/pgpkeys/pgpkeys.txt) 下载。
 
-## D.1.1. 安全官团队
+## D.1.1. 安全官
 
 ```sh
 pub   rsa4096/D9AD2A18057474CB 2022-12-11 [C] [expires: 2030-01-24]

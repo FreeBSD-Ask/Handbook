@@ -3,9 +3,9 @@
 * Lion, John *Lion's Commentary on UNIX, 6th Ed. With Source Code*. ITP Media Group, 1996。ISBN 1573980137
 * Raymond, Eric S. *The New Hacker's Dictionary, 3rd edition*. MIT Press, 1996。ISBN 0-262-68092-0。也称为 [Jargon File](http://www.catb.org/~esr/jargon/html/index.html)
 * Salus, Peter H. *A quarter century of UNIX*. Addison-Wesley Publishing Company, Inc., 1994。ISBN 0-201-54777-5
-* Simon Garfinkel, Daniel Weise, Steven Strassmann. *The UNIX-HATERS Handbook*. IDG Books Worldwide, Inc., 1994。ISBN 1-56884-203-1。已绝版，但可[在线阅读](http://www.simson.net/ref/ugh.pdf)。
+* Simon Garfinkel, Daniel Weise, Steven Strassmann. *The UNIX-HATERS Handbook*. IDG Books Worldwide, Inc., 1994。ISBN 1-56884-203-1。绝版，但可[在线阅读](http://www.simson.net/ref/ugh.pdf)。
 * Don Libes, Sandy Ressler *Life with UNIX* - special edition. Prentice-Hall, Inc., 1989。ISBN 0-13-536657-7
-* *The BSD family tree*。<https://cgit.freebsd.org/src/tree/share/misc/bsd-family-tree>，或 FreeBSD 机器上的 `/usr/share/misc/bsd-family-tree`。
+* *The BSD family tree*。<https://cgit.freebsd.org/src/tree/share/misc/bsd-family-tree>，或 FreeBSD 机器上的 **/usr/share/misc/bsd-family-tree**。
 * *Networked Computer Science Technical Reports Library*。
 * *Old BSD releases from the Computer Systems Research group (CSRG)*。<https://www.mckusick.com/csrg/>：四张 CD 的合集涵盖从 1BSD 到 4.4BSD 及 4.4BSD-Lite2 的所有 BSD 版本（遗憾的是不含 2.11BSD）。最后一张磁盘还存有最终源码及 SCCS 文件。
 * Kernighan, Brian *Unix: A History and a Memoir*. Kindle Direct Publishing, 2020。ISBN 978-169597855-3

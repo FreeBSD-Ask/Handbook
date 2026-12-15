@@ -2,7 +2,7 @@
 
 ## A.2.1. 介绍
 
-自 2020 年 12 月起，FreeBSD 以 git 作为主版本控制系统，用于存放 FreeBSD 基本系统的全部源代码及文档。自 2021 年 4 月起，FreeBSD 以 git 作为唯一版本控制系统，用于存放 FreeBSD 全部 Ports。
+自 2020 年 12 月起，FreeBSD 以 git 作为主要版本控制系统，用于存放 FreeBSD 基本系统的全部源代码及文档。自 2021 年 4 月起，FreeBSD 以 git 作为唯一版本控制系统，用于存放 FreeBSD 全部 Ports。
 
 > **注意**
 >
@@ -20,7 +20,7 @@ Git 可以通过 Ports 安装，也可以作为软件包安装：
 
 ## A.2.3. 运行 Git
 
-要把源码的干净副本获取到本地目录，请使用 `git clone`。这个文件目录称为*工作树*。
+要把源代码的干净副本获取到本地目录，请使用 `git clone`。这个存放文件的目录称为*工作树*。
 
 Git 用 URL 指定存储库。FreeBSD 有三个不同的存储库：`src` 为 FreeBSD 系统源代码，`doc` 为文档，`ports` 为 FreeBSD Ports。三者都可通过 HTTPS 和 SSH 两种协议访问。例如，URL `https://git.FreeBSD.org/src.git` 使用 `https` 协议指定 `src` 存储库的主分支。
 
@@ -35,7 +35,7 @@ Git 用 URL 指定存储库。FreeBSD 有三个不同的存储库：`src` 为 Fr
 | 通过 HTTPS 只读访问 ports 存储库 | `https://git.FreeBSD.org/ports.git` |
 | 通过 anon-ssh 只读访问 ports 存储库 | `ssh://anongit@git.FreeBSD.org/ports.git` |
 
-项目成员维护的外部镜像也可使用，请参阅[外部镜像](#id-a.2.3.4.-wai-bu-jing-xiang)一节。
+项目成员维护的外部镜像也可使用，请参阅[外部镜像](#id-a.2.6.-wai-bu-jing-xiang)一节。
 
 要克隆 FreeBSD 系统源代码存储库的副本：
 
@@ -52,14 +52,14 @@ Git 用 URL 指定存储库。FreeBSD 有三个不同的存储库：`src` 为 Fr
 # git checkout stable/13
 ```
 
-工作树可以用 `git pull` 更新。要更新上例创建的 `/usr/src`，请使用：
+工作树可以用 `git pull` 更新。要更新上例创建的 **/usr/src**，请使用：
 
 ```sh
 # cd /usr/src
 # git pull --rebase
 ```
 
-更新比检出快得多，只传输已更改的文件。
+更新比检出快得多，只传输有变化的文件。
 
 ## A.2.4. 基于 Web 的存储库浏览器
 
@@ -67,7 +67,7 @@ FreeBSD 项目使用 cgit 作为基于 Web 的存储库浏览器：<https://cgit
 
 ## A.2.5. 面向开发者
 
-关于存储库写权限的信息，请参见 [Committer 指南](https://docs.freebsd.org/en/articles/committers-guide/#git-mini-primer)。
+关于存储库写权限的信息，请参见 [提交者指南](https://docs.freebsd.org/en/articles/committers-guide/#git-mini-primer)。
 
 ## A.2.6. 外部镜像
 
@@ -93,7 +93,7 @@ FreeBSD 项目使用 cgit 作为基于 Web 的存储库浏览器：<https://cgit
 
 ## A.2.7. 邮件列表
 
-在 FreeBSD 项目中，关于 git 一般用法和问题的主要邮件列表是 [freebsd-git](https://lists.freebsd.org/subscription/freebsd-git)。更多细节（包括提交消息列表）请参见[邮件列表](../di-33-zhang-wang-luo-fu-wu-qi/33.1.-gai-shu.md)一章。
+在 FreeBSD 项目中，关于 git 一般用法和问题的主要邮件列表是 [freebsd-git](https://lists.freebsd.org/subscription/freebsd-git)。更多细节（包括提交消息列表）请参见[邮件列表](../fu-lu-c-wang-luo-zi-yuan/c.2.-you-jian-lie-biao.md)一章。
 
 ## A.2.8. SSH 主机密钥
 

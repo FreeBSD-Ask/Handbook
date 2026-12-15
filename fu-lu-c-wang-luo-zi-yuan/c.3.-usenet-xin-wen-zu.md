@@ -2,14 +2,14 @@
 
 除了两个 FreeBSD 专属新闻组外，还有许多讨论 FreeBSD 或与 FreeBSD 用户相关的新闻组。
 
-## 1. BSD 专属新闻组
+## C.3.1. BSD 专属新闻组
 
 * [comp.unix.bsd.freebsd.announce](news:comp.unix.bsd.freebsd.announce)
 * [comp.unix.bsd.freebsd.misc](news:comp.unix.bsd.freebsd.misc)
 * [de.comp.os.unix.bsd](news:de.comp.os.unix.bsd)（德语）
 * [fr.comp.os.bsd](news:fr.comp.os.bsd)（法语）
 
-## 2. 其他值得关注的 UNIX® 新闻组
+## C.3.2. 其他值得关注的 UNIX® 新闻组
 
 * [comp.unix](news:comp.unix)
 * [comp.unix.questions](news:comp.unix.questions)
@@ -19,6 +19,6 @@
 * [comp.unix.misc](news:comp.unix.misc)
 * [comp.unix.bsd](news:comp.unix.bsd)
 
-## 3. X Window 系统
+## C.3.3. X Window 系统
 
 * [comp.windows.x](news:comp.windows.x)

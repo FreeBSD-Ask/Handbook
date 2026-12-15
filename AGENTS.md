@@ -95,6 +95,9 @@ This file provides guidance to AI coding agents when working with code in this r
 - `base system` 统一翻译为“基本系统”（禁止译为“基础系统”、“基系统”等变体）。
 - `The FreeBSD Foundation` 翻译为“FreeBSD 基金会”（注意前后空格自动调整，省去 The）。
 - `repository` 统一翻译为“存储库”（禁止译为“仓库”等变体）。
+- `release` 统一翻译为“发行版”（FreeBSD 的 `-RELEASE` 版本与 Linux 发行版同用此词，不再写作“发行版本”）。
+- `provider` 保持英文不翻译（GEOM、GELI 等语境）。
+- `Ports Collection` 统一写作 `Ports`，不写作“Ports 集合”。
 - 所有术语翻译见 `yi-zhe-shuo-ming.md` 对照表
 
 ### CJK 空格
@@ -228,3 +231,9 @@ This file provides guidance to AI coding agents when working with code in this r
   - **MD056 表格列数规则**：表头声明几列，所有数据行都必须有几列；末尾缺空单元格时需补 `| |`，而非省略管道符
 - **textlint**（`.textlintrc`）：仅启用 `ja-space-between-half-and-full-width` 规则，用于 CJK/英文空格检查
 - **lychee**（`.github/lychee.toml`）：6 线程、30 并发、30 秒超时、最多 3 次重试、Chrome UA、排除私有 IP 和 `ftp.freebsd.org`
+- **本地校验工具**（不入库，位于 `.work/tools/handbook-check/`，Rust 编写并 `#![forbid(unsafe_code)]`，可执行文件为 `target/release/handbook-check.exe`）：提供五个子命令，均只读本地文件：
+  - `structure`：对照英文基准核对 35 章、前言与附录的 H2/H3/H4/H5 层级数量
+  - `h1-sync`：检查 `SUMMARY.md` 条目与各文件 H1 是否一致
+  - `tokens`：提取英文与中文的行内代码、命令行、URL，列出技术要素差异（需人工甄别占位符与格式差异）
+  - `path-style`：列出代码块之外、仅含路径的行内代码（应改为加粗）
+  - `links`：校验全书相对链接目标是否存在、`#id-<节号>.-...` 锚点的节号是否存在

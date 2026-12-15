@@ -124,11 +124,11 @@ DNS 协议的实现。
 
 `Berkeley Software Distribution`
 
-[加利福尼亚大学伯克利分校](https://www.berkeley.edu)计算机系统研究组（CSRG）对其在 AT&T 32V UNIX 上所做的改进和修改的命名。FreeBSD 是 CSRG 工作的后继者。
+[加利福尼亚大学伯克利分校](https://www.berkeley.edu)计算机系统研究组（CSRG）对其在 AT&T 32V UNIX® 上所做的改进和修改所起的名称。FreeBSD 是 CSRG 工作的后继者。
 
 `Bikeshed Building`
 
-单车棚效应：人们热衷于对简单话题发表大量意见，而对复杂话题却少有讨论。关于该术语的起源，请参阅常见问题解答。
+单车棚效应：人们热衷于对简单话题发表大量意见，而对复杂话题却少有讨论。关于该术语的起源，请参阅 [常见问题解答](https://docs.freebsd.org/en/articles/faq/#bikeshed-painting)。
 
 ## C
 
@@ -170,7 +170,7 @@ RS232C 信号，表示检测到载波。
 
 `Classical IP over ATM`
 
-ATM 经典 IP。
+ATM 上的经典 IP。
 
 `Clear To Send`
 
@@ -230,7 +230,7 @@ RS232C 信号，授予远程系统发送数据的权限。
 
 `Data Encryption Standard`
 
-一种信息加密方法，传统上用作 UNIX 密码的加密方式及 `crypt(3)` 函数的加密方法。
+一种信息加密方法，传统上是 UNIX® 密码和 [crypt(3)](https://man.freebsd.org/cgi/man.cgi?query=crypt&sektion=3&format=html) 函数的加密方法。
 
 `Data Set Ready`
 
@@ -248,7 +248,7 @@ RS232C 信号，由计算机或终端向调制解调器发送，表示准备好�
 
 `Differentiated System Description Table`
 
-ACPI 表，提供系统基本配置信息。
+ACPI 表，提供基本系统的配置信息。
 
 `Distance-Vector Multicast Routing Protocol`
 
@@ -334,7 +334,7 @@ ACPI 表，提供系统基本配置信息。
 
 `Giant`
 
-一种互斥机制（睡眠 mutex）的名称，用于保护大量内核资源。在机器仅有几十个进程、一块网卡、且只有一个处理器的年代，简单的锁定机制尚可应付。但到了今天，这成为难以接受的性能瓶颈。FreeBSD 开发者正积极将其替换为保护单个资源的锁，这将让单处理器和多处理器机器都能实现更高程度的并行。
+一种互斥机制（睡眠 `mutex`）的名称，用于保护大量内核资源。在机器仅有几十个进程、一块网卡、且只有一个处理器的年代，简单的锁定机制尚可应付。但到了今天，这成为难以接受的性能瓶颈。FreeBSD 开发者正积极将其替换为保护单个资源的锁，这将让单处理器和多处理器机器都能实现更高程度的并行。
 
 `Graphical User Interface`
 
@@ -430,7 +430,7 @@ Intel 的编译器，用于将 ASL 转换为 AML。
 
 `Internet Protocol`
 
-在互联网上传输数据包的基本协议，是 TCP/IP 协议栈的核心组成部分。最初由美国国防部开发。没有互联网协议，互联网不会是如今的样子。更多信息，请参阅 [RFC 791](https://www.rfc-editor.org/rfc/rfc791.txt)。
+在互联网上传输数据包的基本协议，是 TCP/IP 协议栈中极其重要的组成部分。最初由美国国防部开发。没有互联网协议，互联网不会是如今的样子。更多信息，请参阅 [RFC 791](https://www.rfc-editor.org/rfc/rfc791.txt)。
 
 `Internet Service Provider`
 
@@ -440,7 +440,7 @@ Intel 的编译器，用于将 ASL 转换为 AML。
 
 `KAME`
 
-日语中意为“乌龟”，在计算机领域中指 [KAME 项目](http://www.kame.net/)，该项目致力于 IPv6 的实现。
+日语中意为“乌龟”，在计算机领域中指 [KAME 项目](https://www.kame.net/)，该项目致力于 IPv6 的实现。
 
 `KDC`
 
@@ -514,7 +514,7 @@ Intel 的编译器，用于将 ASL 转换为 AML。
 
 `Lock Order Reversal`
 
-FreeBSD 内核使用多个资源锁来协调对这些资源的争用。FreeBSD-CURRENT 内核中包含一个运行时锁诊断系统（在发布版本中移除），名为 [witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html)，用于检测锁错误可能导致的死锁。（[witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html) 实际上偏保守，因此可能产生误报。）真阳性报告表示“如果运气不好，这里本来会死锁”。真阳性 LOR 通常会迅速修复，因此在向邮件列表发帖之前，请先查阅 [https://lists.FreeBSD.org/subscription/freebsd-current](https://lists.FreeBSD.org/subscription/freebsd-current) 和 [LORs Seen](https://sources.zabbadoz.net/freebsd/lor.html) 页面。
+FreeBSD 内核使用多个资源锁来协调对这些资源的争用。FreeBSD-CURRENT 内核中包含一个运行时锁诊断系统（在发布版本中移除），名为 [witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html)，用于检测锁错误可能导致的死锁。（[witness(4)](https://man.freebsd.org/cgi/man.cgi?query=witness&sektion=4&format=html) 实际上偏保守，因此可能产生误报。）真阳性报告表示“如果运气不好，这里本来会死锁”。真阳性 LOR 通常很快就会得到修复，因此在向邮件列表发帖之前，请先查阅 [https://lists.FreeBSD.org/subscription/freebsd-current](https://lists.FreeBSD.org/subscription/freebsd-current) 和 [LORs Seen](https://sources.zabbadoz.net/freebsd/lor.html) 页面。
 
 ## M
 
@@ -598,7 +598,7 @@ FreeBSD 内核使用多个资源锁来协调对这些资源的争用。FreeBSD-C
 
 `Message Of The Day`
 
-一条消息，通常在登录时显示，常用于向系统用户发布通知。
+一条消息，通常在登录时显示，常用于向系统用户发布信息。
 
 `Multi-Level Security`
 
@@ -640,7 +640,7 @@ FreeBSD 内核使用多个资源锁来协调对这些资源的争用。FreeBSD-C
 
 `New Technology File System`
 
-由 Microsoft 开发的文件系统，用于其“新技术”操作系统，如 Windows 2000、Windows NT 和 Windows XP。
+由 Microsoft 开发的文件系统，用于其“新技术”操作系统，如 Windows® 2000、Windows NT® 和 Windows® XP。
 
 `Network Time Protocol`
 
@@ -806,7 +806,7 @@ PostScript 打印机描述。
 
 `Problem Report`
 
-对 FreeBSD 源代码或文档中发现的某种问题的描述。请参阅如何撰写 FreeBSD 问题报告。
+对 FreeBSD 源代码或文档中发现的某种问题的描述。请参阅[如何撰写 FreeBSD 问题报告](https://docs.freebsd.org/en/articles/problem-reports/)。
 
 `Process ID`
 
@@ -814,7 +814,7 @@ PostScript 打印机描述。
 
 `Project Evil`
 
-NDISulator 的工作代号，由 Bill Paul 编写并命名——他如此命名，是指从哲学角度来看，竟然需要这样的东西本身就是一件糟糕的事。NDISulator 是一个特殊的兼容模块，让 Microsoft Windows NDIS miniport 网络驱动程序能在 FreeBSD/i386 上使用。这通常是使用闭源驱动程序网卡的唯一途径。参见 **src/sys/compat/ndis/subr_ndis.c**。
+NDISulator 的工作代号，由 Bill Paul 编写并命名——他如此命名，是指从哲学角度来看，竟然需要这样的东西本身就是一件糟糕的事。NDISulator 是一个特殊的兼容模块，让 Microsoft Windows™ NDIS miniport 网络驱动程序能在 FreeBSD/i386 上使用。这通常是使用闭源驱动程序网卡的唯一途径。参见 **src/sys/compat/ndis/subr_ndis.c**。
 
 ## R
 
@@ -860,7 +860,7 @@ NDISulator 的工作代号，由 Bill Paul 编写并命名——他如此命名�
 
 `Revision Control System`
 
-修订控制系统（RCS）是实现纯文本文件“版本控制”的最古老软件套件之一。它能对每个文件的修订版本进行存储、检索、归档、日志记录、标识与合并。RCS 由多个协同工作的小工具组成。它缺少一些现代版本控制系统（如 Git）中的功能，但对于一小组文件而言，安装、配置和使用都非常简单。
+修订控制系统（RCS）是实现纯文本文件“修订控制”的最古老软件套件之一。它能对每个文件的修订版本进行存储、检索、归档、日志记录、标识与合并。RCS 由多个协同工作的小工具组成。它缺少一些现代修订控制系统（如 Git）中的功能，但对于一小组文件而言，安装、配置和使用都非常简单。
 
 另请参阅[Subversion](./shu-yu-biao.md)。
 
@@ -876,7 +876,7 @@ RS232C 引脚或线路，数据通过它接收。
 
 `Reduced Instruction Set Computer`
 
-一种处理器设计方法，将硬件能执行的操作简化，但尽量通用化。这可以降低功耗、减少晶体管数量，并在某些情况下带来更优的性能和更高的代码密度。RISC 处理器的例子包括 Alpha、SPARC、ARM 和 PowerPC。
+一种处理器设计方法，将硬件能执行的操作简化，但尽量通用化。这可以降低功耗、减少晶体管数量，并在某些情况下带来更优的性能和更高的代码密度。RISC 处理器的例子包括 Alpha、SPARC®、ARM® 和 PowerPC®。
 
 `Redundant Array of Inexpensive Disks`
 
@@ -1012,7 +1012,7 @@ Subversion 是 FreeBSD 项目当前使用的版本控制系统。
 
 `TGT`
 
-参见[凭据授予票据](./shu-yu-biao.md)。
+参见[票据授予票据](./shu-yu-biao.md)。
 
 `TSC`
 
@@ -1020,11 +1020,11 @@ Subversion 是 FreeBSD 项目当前使用的版本控制系统。
 
 `Ticket-Granting Ticket`
 
-凭据授予票据。
+票据授予票据。
 
 `Time Stamp Counter`
 
-现代 Pentium 处理器内部的性能分析计数器，统计核心频率时钟周期。
+现代 Pentium® 处理器内部的性能分析计数器，统计核心频率时钟周期。
 
 `Transmission Control Protocol`
 
@@ -1076,7 +1076,7 @@ RS232C 引脚或线路，数据通过它发送。
 
 `Unix File System Version 1`
 
-原始的 UNIX 文件系统，有时称为伯克利快速文件系统。
+原始的 UNIX® 文件系统，有时称为伯克利快速文件系统。
 
 `Unix File System Version 2`
 
@@ -1088,7 +1088,7 @@ UFS1 的扩展，在 FreeBSD 5-CURRENT 中引入。UFS2 增加了 64 位块指�
 
 `User ID`
 
-分配给每位计算机用户的唯一编号，用于标识该用户的资源和权限。
+分配给每位计算机用户的唯一编号，据此可以确定分配给该用户的资源和权限。
 
 `User Datagram Protocol`
 
