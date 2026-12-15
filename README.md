@@ -6,7 +6,7 @@
 
 FreeBSD 官方手册（FreeBSD Handbook）的中文翻译项目，基于 GitBook 格式，发布在 <https://handbook.bsdcn.org>。
 
-翻译基准为 FreeBSD 官方文档存储库（<https://github.com/freebsd/freebsd-doc>）的主分支，当前对应 git 版本 04d4762a1c2d023e41c42e4be0807c764d5cbee1，英文原版见 <https://docs.freebsd.org/en/books/handbook/book/>。
+翻译基准为 FreeBSD 官方文档存储库（<https://github.com/freebsd/freebsd-doc>）的主分支，当前对应 git 版本 a6a84b2609acf7f9910ce82daca887b894810585，英文原版见 <https://docs.freebsd.org/en/books/handbook/book/>。
 
 ## 项目状态
 

@@ -1,6 +1,6 @@
 # 译者说明
 
-本手册的中文译文以 FreeBSD 官方文档存储库（<https://github.com/freebsd/freebsd-doc>）主分支为基准，当前对应 git 版本 04d4762a1c2d023e41c42e4be0807c764d5cbee1，2026.12 完成全书逐章重译与逐句校对。以下术语对照表是翻译与校对时的用词依据。
+本手册的中文译文以 FreeBSD 官方文档存储库（<https://github.com/freebsd/freebsd-doc>）主分支为基准，当前对应 git 版本 a6a84b2609acf7f9910ce82daca887b894810585，2026.12 完成全书逐章重译与逐句校对。以下术语对照表是翻译与校对时的用词依据。
 
 ## 术语翻译对照表
 
