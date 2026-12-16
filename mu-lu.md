@@ -311,7 +311,7 @@
 * [25.5.在 FreeBSD 上安装 VirtualBox™](di-25-zhang-xu-ni-hua/25.5.-zai-freebsd-shang-an-zhuang-virtualbox.md)
 * [25.6.使用 FreeBSD 上的 QEMU 虚拟化](di-25-zhang-xu-ni-hua/25.6.-shi.yong.freebsd.shang.qemu.xu.ni.hua.md)
 * [25.7.使用 FreeBSD 上的 bhyve 虚拟机](di-25-zhang-xu-ni-hua/25.7.-shi-yong-freebsd-shang-de-bhyve-xu-ni-ji.md)
-* [25.8.基于 FreeBSD 的 Xen™ 虚拟机](di-25-zhang-xu-ni-hua/25.8.-ji.yu.freebsd.xen.xu.ni.ji.md)
+* [25.8.FreeBSD 作为 Xen™ 宿主](di-25-zhang-xu-ni-hua/25.8.-ji.yu.freebsd.xen.xu.ni.ji.md)
 
 ## 第 26 章 本地化——i18n/L10n 的使用和设置
 
