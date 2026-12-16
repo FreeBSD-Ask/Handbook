@@ -367,7 +367,7 @@
 * [31.2.配置 PPP](di-31-zhang-ppp/31.2.-pei-zhi-ppp.md)
 * [31.3.PPP 连接的故障排除](di-31-zhang-ppp/31.3.-ppp-lian-jie-de-gu-zhang-pai-chu.md)
 * [31.4.使用以太网 PPP（PPPoE）](di-31-zhang-ppp/31.4.-shi-yong-yi-tai-wang-ppppppoe.md)
-* [31.5.使用 ATM 上的 PPP (PPPoA)](di-31-zhang-ppp/31.5.-shi-yong-atm-shang-de-ppp-pppoa.md)
+* [31.5.使用 ATM 上的 PPP（PPPoA）](di-31-zhang-ppp/31.5.-shi-yong-atm-shang-de-ppp-pppoa.md)
 
 ## 第 32 章 电子邮件
 
