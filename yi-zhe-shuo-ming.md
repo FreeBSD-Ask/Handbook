@@ -1,9 +1,12 @@
 # 译者说明
 
+本手册的中文译文以 FreeBSD 官方文档存储库（<https://github.com/freebsd/freebsd-doc>）主分支为基准，当前对应 git 版本 a6a84b2609acf7f9910ce82daca887b894810585，2026.12 完成全书逐章重译与逐句校对。以下术语对照表是翻译与校对时的用词依据。
+
 ## 术语翻译对照表
 
 | 英语 | 翻译 | 说明 |
 | ---- | ---- | ---- |
+| release | 发行版 | FreeBSD 的 `-RELEASE` 版本与 Linux 发行版同用此词 |
 | advanced users | 专业用户 | |
 | Audit Review | 审计复核 | |
 | Backspace | 退格键 | `退格键` |
@@ -20,7 +23,7 @@
 | Installing Applications: Packages and Ports | 安装应用程序：软件包和 Ports | |
 | Internet | 互联网 | 无需加“公开”，互联网在理论上本就是开放的 |
 | issue command | 执行命令 | 不是“发出” |
-| jail | jail | 一般应该小写 |
+| jail | jail | 保持英文，正文一般小写（标题除外） |
 | Kernel Limits | 内核参数 | [内核限制实际上就是内核参数](https://eloquence.marxmeier.com/sdb/html/linux_limits.html) |
 | key bindings | 组合键 | |
 | keymap | 键盘布局 | |
@@ -44,7 +47,7 @@
 | PAE（Physical Address Extension） | 物理地址扩展 | |
 | partition schemes | 分区表/分区方案 | |
 | per-user calls | 每用户调用数 | |
-| Ports Collection | Ports | `Collection` 似乎看起来无用。Ports Collection 实际上就是 Ports，但是单个的软件则为 port |
+| Ports Collection | Ports | `Collection` 似乎看起来无用。Ports Collection 实际上就是 Ports；单个软件写作 Port（首字母大写 P） |
 | ports skeleton | ports 框架 | |
 | ports tree | 树无意义，不翻译 | |
 | principal | 主体 | Kerberos |

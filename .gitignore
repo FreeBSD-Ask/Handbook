@@ -3,7 +3,7 @@
 # Edit at https://www.toptal.com/developers/gitignore?templates=windows,linux,node,yarn,vue,vuejs
 
 ### 归档链接
-
+.mimosa
 archive_log*
 archive_cache.json
 ### Linux ###
@@ -235,3 +235,8 @@ $RECYCLE.BIN/
 *.adoc
 /en
 /script
+/translation-methodology
+
+# 翻译工作区（方法论中间产物，不入库）
+.work/
+/.mimosa

@@ -6,12 +6,16 @@
 
 FreeBSD 官方手册（FreeBSD Handbook）的中文翻译项目，基于 GitBook 格式，发布在 <https://handbook.bsdcn.org>。
 
-翻译基准为 FreeBSD 最新 RELEASE 版本（<https://github.com/freebsd/freebsd-doc> git 版本 e050e65347c6967f74ed9ff20f19e3eef91c0857），英文原版见 <https://docs.freebsd.org/en/books/handbook/book/>。
+翻译基准为 FreeBSD 官方文档存储库（<https://github.com/freebsd/freebsd-doc>）的主分支，当前对应 git 版本 a6a84b2609acf7f9910ce82daca887b894810585，英文原版见 <https://docs.freebsd.org/en/books/handbook/book/>。
 
 ## 项目状态
 
 - ✅ 第 1-35 章翻译完成
 - ✅ 全部章节校对完成（2026.7.2）
+- ✅ 全书结构与术语回归复核完成（2026.12.11）
+- ✅ 按 freebsd-doc 最新英文基准全书逐章重译完成（2026.12.14）
+- ✅ 全书逐句深度校对与格式统一完成（2026.12.15）
+- ✅ 全书全局三校（第三轮逐句复核）完成（2026.12.17）
 
 目前持续进行质量改进和英文原版同步。
 
@@ -43,6 +47,7 @@ Handbook/
 3. **命令行前缀**：`#` 表示 root 权限，`$` 表示普通用户
 4. **禁止 HTML**：本项目不支持任何 HTML 语法
 5. **文件命名**：使用拼音 slug，禁止空格、中文字符或英文冒号
+6. **Port 与 jail**：集合/复数写作 Ports，单个软件写作 Port（大写 P）；jail 保持英文，正文小写
 
 ### 标题管理
 
